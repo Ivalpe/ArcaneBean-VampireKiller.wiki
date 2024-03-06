@@ -14,8 +14,8 @@ Iván Álvarez: (FALTA)
 
 ### Index
 
-*  General Analysis
-* Design
-* UI
-* Audio
-* Art
+* [General Analysis](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/General-Analysis)
+* [Design](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/Design)
+* [UI](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/UI)
+* [Audio](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/Audio)
+* [Art](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/Art)
