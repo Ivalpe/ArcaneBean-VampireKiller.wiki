@@ -4,12 +4,27 @@ Simon Belmont, a fearless vampire hunter, enters Dracula's castle wielding a mys
 
 ### Students
 
-Bernat Loza:
+Bernat Loza: (FALTA)
 
-Iván Álvarez:
+Iván Álvarez: (FALTA)
 
 ### Sections:
 
 -FOTO-
 
 ## General Analysis
+
+Genre: 
+
+Platform
+
+Similar games:
+
+Castlevania (PONER INFORMACION)
+
+Metroid (PONER INFORMACION)
+
+Ninja Gaiden (PONER INFORMACION)
+
+Market Positioning:
+
