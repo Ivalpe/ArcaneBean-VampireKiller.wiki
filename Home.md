@@ -52,8 +52,50 @@ Ninja Gaiden (PONER INFORMACION)
 
 ### History of versions
 
-
-
 # Design
 
+## Narrative Structure  
 
+## Levels
+
+### Diffculty
+
+### Items  (https://www.castlevaniacrypt.com/vk/) AQUI ESTÁ TODO
+
+### Power-Ups
+
+### Enemies
+
+### Bosses
+
+## Gameplay
+
+## Controls
+
+# UI
+
+## Menus
+
+## HUD
+
+## UI Elements
+
+# Audio
+
+## Music (https://www.vgmuseum.com/mrp/multi/mp3s.htm#vkill)
+
+## FX
+
+## All Audio Files
+
+### WAV
+
+### OGG
+
+# ART
+
+## Mood Analysis
+
+## Sprites
+
+## Level Art
