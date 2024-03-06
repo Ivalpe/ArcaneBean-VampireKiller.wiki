@@ -8,17 +8,17 @@ Bernat Loza: (FALTA)
 
 Iván Álvarez: (FALTA)
 
-### Sections:
+### Sections
 
 -FOTO-
 
 # General Analysis
 
-## Genre: 
+## Genre
 
 Platform
 
-## Similar games:
+## Similar games
 
 Castlevania (PONER INFORMACION)
 
@@ -26,5 +26,32 @@ Metroid (PONER INFORMACION)
 
 Ninja Gaiden (PONER INFORMACION)
 
-## Market Positioning:
+## Market Positioning
+
+### Achievements
+
+### Sales
+
+### Awards
+
+## Technical Profile
+
+### Hardware
+
+### Original Resolution
+
+### FPS
+
+## History of the game
+
+### Originals creators
+
+### Release Date
+
+### Hardware
+
+### History of versions
+
+# Design
+
 
