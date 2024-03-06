@@ -14,8 +14,8 @@ Iván Álvarez: (FALTA)
 
 ### Index
 
-> General Analysis
-> Design
-> UI
-> Audio
-> Art
+*  General Analysis
+* Design
+* UI
+* Audio
+* Art
