@@ -12,7 +12,7 @@ Iván Álvarez: (FALTA)
 
 -FOTO-
 
-## General Analysis
+# General Analysis
 
 ## Genre: 
 
