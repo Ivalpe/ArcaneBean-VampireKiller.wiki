@@ -1,5 +1,3 @@
-# General Analysis
-
 ## Genre
 
 Platform
