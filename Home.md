@@ -14,11 +14,11 @@ Iván Álvarez: (FALTA)
 
 ## General Analysis
 
-Genre: 
+## Genre: 
 
 Platform
 
-Similar games:
+## Similar games:
 
 Castlevania (PONER INFORMACION)
 
@@ -26,5 +26,5 @@ Metroid (PONER INFORMACION)
 
 Ninja Gaiden (PONER INFORMACION)
 
-Market Positioning:
+## Market Positioning:
 
