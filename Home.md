@@ -1,6 +1,8 @@
 # Vampire Killer
 
-Simon Belmont, a fearless vampire hunter, enters Dracula's castle wielding a mystical whip inherited from his father. His mission: to slay the evil Count and rid the world of darkness.
+"Vampire Killer" is often considered a precursor to the famous "Castlevania" series, developed by Konami. It was released in 1986 for the MSX computer platform, and it is a platform-adventure game.
+
+In "Vampire Killer," players take on the role of Simon Belmont, who is on a quest to defeat the evil Count Dracula. The gameplay involves traversing through a series of interconnected levels, battling enemies such as zombies, bats, and other creatures of the night, and ultimately confronting Dracula himself.
 
 ### Students
 [![Screenshot1 vampire killer](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)
