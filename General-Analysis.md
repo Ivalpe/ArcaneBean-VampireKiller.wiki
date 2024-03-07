@@ -10,7 +10,9 @@ Given its non-linear level design and emphasis on exploration, "Vampire Killer" 
 ## Similar games
 
 Castlevania:
-"Castlevania" is a long-running video game series developed by Konami. The series is known for its Gothic horror themes, challenging gameplay, and iconic characters. The central plot revolves around the Belmont family's centuries-long battle against the vampire lord, Count Dracula, and other supernatural entities.
+"Castlevania" is a long-running video game series developed by Konami. The series is known for its Gothic horror themes, challenging gameplay, and iconic characters. The central plot revolves around the Belmont family's centuries-long battle against the vampire lord, Count Dracula, and other supernatural entities. 
+It is one of the originators or founders of the now famous and popular Metroidvania genre. 
+The essence of Metroidvania games revolves around exploration, non-linear progression, and interconnected world design. Players are encouraged to explore vast, intricately crafted environments filled with secrets and hidden passages. 
 
 ![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot2.jpg)
 
@@ -20,7 +22,17 @@ The gameplay of "Castlevania" typically involves side-scrolling platforming and 
 
 Throughout the series, players utilize a variety of weapons and sub-weapons, such as whips, swords, axes, and holy water, to dispatch enemies. Additionally, players often encounter bosses at the end of each level or stage, requiring strategic use of weapons and memorization of attack patterns to defeat.
 
-Metroid (PONER INFORMACION)
+Metroid:
+Certainly! The "Metroid" series is a pioneering franchise in the realm of video games, known for its exploration-based gameplay, science fiction themes, and strong female protagonist, Samus Aran. Created by Nintendo, the series debuted in 1986 with the release of the first game, simply titled "Metroid," for the Nintendo Entertainment System (NES).
+Also, It's the other originator/founder of the genre explainel earlier, Metroidvania.
+
+![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot5.png)
+
+In "Metroid," players assume the role of Samus Aran, a bounty hunter equipped with a powered exoskeleton suit known as the Power Suit. The gameplay revolves around exploration of a vast, interconnected world, where players navigate through labyrinthine environments, solve puzzles, and battle hostile alien creatures.
+
+![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot6.png)
+
+One of the hallmark features of the "Metroid" series is its non-linear progression. Players often encounter obstacles or areas that cannot be accessed without specific upgrades or abilities. As players collect new power-ups, such as missiles, energy tanks, and movement-enhancing abilities like the Morph Ball and Space Jump, they gain access to previously inaccessible areas, encouraging exploration and backtracking.
 
 Ninja Gaiden (PONER INFORMACION)
 
