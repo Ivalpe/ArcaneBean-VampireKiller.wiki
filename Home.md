@@ -8,10 +8,6 @@ Bernat Loza: (FALTA)
 
 Iván Álvarez: (FALTA)
 
-### Sections
-
--FOTO-
-
 ### Index
 
 * [General Analysis](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/wiki/General-Analysis)
