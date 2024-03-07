@@ -24,6 +24,7 @@ The gameplay of "Castlevania" typically involves side-scrolling platforming and 
 Throughout the series, players utilize a variety of weapons and sub-weapons, such as whips, swords, axes, and holy water, to dispatch enemies. Additionally, players often encounter bosses at the end of each level or stage, requiring strategic use of weapons and memorization of attack patterns to defeat.
 
 Metroid:
+
 Certainly! The "Metroid" series is a pioneering franchise in the realm of video games, known for its exploration-based gameplay, science fiction themes, and strong female protagonist, Samus Aran. Created by Nintendo, the series debuted in 1986 with the release of the first game, simply titled "Metroid," for the Nintendo Entertainment System (NES).
 Also, It's the other originator/founder of the genre explainel earlier, Metroidvania.
 
@@ -34,8 +35,6 @@ In "Metroid," players assume the role of Samus Aran, a bounty hunter equipped wi
 ![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot6.png)
 
 One of the hallmark features of the "Metroid" series is its non-linear progression. Players often encounter obstacles or areas that cannot be accessed without specific upgrades or abilities. As players collect new power-ups, such as missiles, energy tanks, and movement-enhancing abilities like the Morph Ball and Space Jump, they gain access to previously inaccessible areas, encouraging exploration and backtracking.
-
-Ninja Gaiden (PONER INFORMACION)
 
 ## Market Positioning (ESTO NO LO ENCUENTRO)
 
@@ -57,14 +56,27 @@ Was released for MSX2 in 1986 and for Windows and Wii U in 2014.
 
 ## History of the game
 
-### Originals creators
+"Vampire Killer," developed and published by Konami, emerged onto the gaming scene on October 30, 1986, for the MSX platform. Akihiko Nagata served as the game's designer, while Kinuyo Yamashita composed its memorable soundtrack. This action-platformer, with its single-player mode, showcased innovative gameplay and atmospheric design. Released initially in Japan, "Vampire Killer" made its way to European shores in 1987. The game, presented in cartridge format, remains a significant milestone in gaming history, setting the stage for the iconic Castlevania series.
 
-Konami
-
-### Release Date
-
-Was released at Japan in 30/10/1986 and in Europe in 1987
-
-### Hardware
+![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/logo%20konami.png)![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/Akihiko%20Nagata.jpg)
 
 ### History of versions
+
+Title: Vampire Killer (English), 悪魔城ドラキュラ (Japanese)
+Also known as: Castlevania
+Developed by: Konami
+Year: 1986
+Month: October
+System: MSX 2
+Published by: Konami
+Media type: MegaROM (128kB)
+Product code: RC744
+Released in:
+
+Japan (5,800 Yen)
+Germany, Spain, France, Netherlands, United Kingdom
+Manual: Available online
+Released in Korea by Prosoft, titled "악마성 드라큐라"
+Media type: MegaROM (128kB)
+Product code: CSX-G004R
+Note: The Korean release is pirated and was released without permission.
