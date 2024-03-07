@@ -1,4 +1,4 @@
-## Music (https://www.vgmuseum.com/mrp/multi/mp3s.htm#vkill)
+## Music
 
 * Vampire Killer      | Stage 1: Castle Entrance
 * Poison Mind         | Boss Music
@@ -19,10 +19,10 @@
 
 ## All Audio Files
 
-### WAV
+### Link to the music in wav format
 
 https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Wav
 
-### OGG
+### Link to the music in ogg format
 
 https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Ogg
