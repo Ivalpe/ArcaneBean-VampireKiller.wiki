@@ -21,4 +21,8 @@
 
 ### WAV
 
+https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Wav
+
 ### OGG
+
+https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Ogg
