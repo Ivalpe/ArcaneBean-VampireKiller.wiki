@@ -9,7 +9,7 @@ In "Vampire Killer," players take on the role of Simon Belmont, who is on a ques
 
 
 ### Students
-[![Screenshot1 vampire killer](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)
+
 Bernat Loza: (FALTA)
 
 Iván Álvarez: (FALTA)
