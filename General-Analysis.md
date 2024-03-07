@@ -10,7 +10,6 @@ Given its non-linear level design and emphasis on exploration, "Vampire Killer" 
 ## Similar games
 
 Castlevania:
-
 "Castlevania" is a long-running video game series developed by Konami. The series is known for its Gothic horror themes, challenging gameplay, and iconic characters. The central plot revolves around the Belmont family's centuries-long battle against the vampire lord, Count Dracula, and other supernatural entities. 
 It is one of the originators or founders of the now famous and popular Metroidvania genre. 
 The essence of Metroidvania games revolves around exploration, non-linear progression, and interconnected world design. Players are encouraged to explore vast, intricately crafted environments filled with secrets and hidden passages. 
