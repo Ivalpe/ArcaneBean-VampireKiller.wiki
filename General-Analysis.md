@@ -10,6 +10,15 @@ Given its non-linear level design and emphasis on exploration, "Vampire Killer" 
 ## Similar games
 
 Castlevania:
+"Castlevania" is a long-running video game series developed by Konami. The series is known for its Gothic horror themes, challenging gameplay, and iconic characters. The central plot revolves around the Belmont family's centuries-long battle against the vampire lord, Count Dracula, and other supernatural entities.
+
+![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot2.jpg)
+
+The gameplay of "Castlevania" typically involves side-scrolling platforming and action elements. Players control a protagonist, usually a member of the Belmont family or a related character, as they journey through Dracula's castle and its surrounding areas, battling various monsters and creatures of the night.
+
+![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot3.png)![](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot4.png)
+
+Throughout the series, players utilize a variety of weapons and sub-weapons, such as whips, swords, axes, and holy water, to dispatch enemies. Additionally, players often encounter bosses at the end of each level or stage, requiring strategic use of weapons and memorization of attack patterns to defeat.
 
 Metroid (PONER INFORMACION)
 
