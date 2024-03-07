@@ -9,7 +9,7 @@ Given its non-linear level design and emphasis on exploration, "Vampire Killer" 
 
 ## Similar games
 
-Castlevania (PONER INFORMACION)
+Castlevania:
 
 Metroid (PONER INFORMACION)
 
