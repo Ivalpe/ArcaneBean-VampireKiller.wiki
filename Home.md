@@ -3,7 +3,7 @@
 Simon Belmont, a fearless vampire hunter, enters Dracula's castle wielding a mystical whip inherited from his father. His mission: to slay the evil Count and rid the world of darkness.
 
 ### Students
-![Screenshot1 vampire killer](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)
+![Screenshot1 vampire killer](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Image/screenshot1.jpg)<img src="https://your-image-url.type" width="100" height="100">
 Bernat Loza: (FALTA)
 
 Iván Álvarez: (FALTA)
