@@ -8,13 +8,22 @@ Simon Belmont, descendant of Christopher Belmont, knows that as a member of the 
 
 
 ## Levels:
-He've decided todo level 0, the intro and level 2
+He've decided todo level 0, the intro and level 2.
 
 ### Diffculty:
 
 Determining the difficulty level of each level is a difficult task due to each person's skill level. But we found that as logical as it seems, players struggle to complete the level as the stage progresses. This happens because each level is designed to be more difficult than the next.
 
-### Items  (https://www.castlevaniacrypt.com/vk/) AQUI ESTÁ TODO
+## Level 0:
+
+### Items:  (https://www.castlevaniacrypt.com/vk/) AQUI ESTÁ TODO
+
+This first level is the start of the game, so, in proportion it has way less items. Here we have a list of items that we find in this first level:
+
+| Items         | Name          | found         | Description   |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 ### Power-Ups
 
