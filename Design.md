@@ -71,4 +71,28 @@ This first level is the start of the game, so, in proportion it has way less ite
 
 ## Gameplay
 
+Castle Exploration: The player controls the protagonist, Simon Belmont, who must explore a sprawling Gothic castle full of interconnecting rooms, hallways, and different themed areas. During the exploration, Simon will face enemies such as bats, skeletons, zombies and other supernatural beings.
+Also, you will find different aid items such as life restorative, Invincibility items, or keys to open doors.
+
+Combat: Simon Belmont uses his whip as his main weapon to fight enemies. Additionally, you can pick up different sub-weapons such as axes, holy water, and crosses, which have special and limited abilities. Combat requires skill and precision to dodge enemy attacks and defeat challenging bosses.
+
+Platforms and traps: The castle is full of moving platforms, deadly traps and obstacles that Simon must overcome. The player must jump with precision, avoid traps and avoid falling into pits or gorges.
+
+Exploring Secrets: The game encourages players to search for secrets and alternative routes within the castle. This may involve finding keys to open locked doors, discovering hidden areas, and solving puzzles to progress through the game.
+
+Bosses and Challenges: At different points in the game, Simon will face powerful bosses or mini-bosses that will test his combat skills and his ability to adapt to different attack patterns.
+
+Power-ups and upgrades: During his search, Simon can find power-ups that increase his health, give him extra lives, or improve his abilities.
+
+Aesthetics and atmosphere: Vampire Killer is distinguished by its gothic atmosphere, its memorable soundtrack and its detailed graphics that create an immersive and spooky atmosphere.
+
 ## Controls
+Move Simon: Use the arrow keys to move Simon Belmont left or right, as well as crouch or climb stairs if they are present on the stage.
+
+Jump: Use the jump key to make Simon jump over obstacles, traps and enemies. It is important to master jumping to overcome platform challenges and avoid dangers.
+
+Attack: Use the attack button to have Simon use his whip against enemies. You can also switch between sub-weapons you have collected to use them strategically during combat.
+
+Select Sub-Weapons: If you have collected sub-weapons such as axes, holy water or crosses, you can select them using a designated button to switch between the various sub-weapons.
+
+These controls vary depending on the platform Vampire Killer is played on, but for the original MSX version, these would be the basic controls for managing Simon Belmont through the game.
