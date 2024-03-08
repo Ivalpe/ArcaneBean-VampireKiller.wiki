@@ -51,20 +51,35 @@ Was released for MSX2 in 1986 and for Windows and Wii U in 2014.
 ### History of versions
 
 Title: Vampire Killer (English), 悪魔城ドラキュラ (Japanese)
+
 Also known as: Castlevania
+
 Developed by: Konami
+
 Year: 1986
+
 Month: October
+
 System: MSX 2
+
 Published by: Konami
+
 Media type: MegaROM (128kB)
+
 Product code: RC744
+
 Released in:
 
 Japan (5,800 Yen)
+
 Germany, Spain, France, Netherlands, United Kingdom
+
 Manual: Available online
+
 Released in Korea by Prosoft, titled "악마성 드라큐라"
+
 Media type: MegaROM (128kB)
+
 Product code: CSX-G004R
+
 Note: The Korean release is pirated and was released without permission.
