@@ -60,14 +60,14 @@ This first level is the start of the game, so, in proportion it has way less ite
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Bat  |  Stage 1, 2, and 4 |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/BonePillar.png)  | Bone Pillar  |  Stage 2, 3, and 5 |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Knight.png)  | Knight  | Stage 2  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/MedusaHead.png)  | Content Cell  |   |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/MedusaHead.png)  | Medusa Head  |  Stage 2, 3, and 5 |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/SkullHead.png)  | Skull Head  | Stage 2 and 3  |
 
 ### Bosses
 
 | Enemy         | Name          | Location      |
 | ------------- | ------------- | ------------- |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Bosses/Medusa.png)  | Content Cell  |   |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Bosses/Medusa.png)  | Medusa |  Stage 2 |
 
 ## Gameplay
 
