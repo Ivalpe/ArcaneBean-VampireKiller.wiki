@@ -58,10 +58,16 @@ This first level is the start of the game, so, in proportion it has way less ite
 | Enemy         | Name          |
 | ------------- | ------------- |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/BonePillar.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Knight.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/MedusaHead.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/SkullHead.png)  | Content Cell  |
 
 ### Bosses
+
+| Enemy         | Name          |
+| ------------- | ------------- |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Bosses/Medusa.png)  | Content Cell  |
 
 ## Gameplay
 
