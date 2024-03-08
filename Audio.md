@@ -15,8 +15,6 @@
 * Player Miss         | Simon's Death
 * Game Over           | Game Over Screen
 
-## FX
-
 ## All Audio Files
 
 ### Link to the music in wav format
