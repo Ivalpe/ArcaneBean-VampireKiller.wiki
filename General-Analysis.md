@@ -68,18 +68,10 @@ Media type: MegaROM (128kB)
 
 Product code: RC744
 
-Released in:
-
-Japan (5,800 Yen)
-
-Germany, Spain, France, Netherlands, United Kingdom
+Released in:Japan (5,800 Yen), Germany, Spain, France, Netherlands, United Kingdom. Released in Korea by Prosoft, titled "악마성 드라큐라"
 
 Manual: Available online
 
-Released in Korea by Prosoft, titled "악마성 드라큐라"
-
-Media type: MegaROM (128kB)
-
-Product code: CSX-G004R
+Product code: CSX-G004R (corea)
 
 Note: The Korean release is pirated and was released without permission.
