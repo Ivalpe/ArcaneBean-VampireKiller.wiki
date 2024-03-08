@@ -8,7 +8,7 @@ Simon Belmont, descendant of Christopher Belmont, knows that as a member of the 
 
 
 ## Levels:
-He've decided todo level 0, the intro and level 2.
+We've decided todo level 0, the intro and level 2.
 
 ### Diffculty:
 
