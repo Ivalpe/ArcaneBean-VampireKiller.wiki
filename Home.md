@@ -9,15 +9,17 @@ In "Vampire Killer," players take on the role of Simon Belmont, who is on a ques
 
 
 ### Students
-
+![Bernat](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Photos/Bernat.jpg)
 Bernat Loza: https://github.com/Bernifoxjedi
 
 * Design
-* Gemeral analisis
+* General analysis
 * Welcome Page
 
 
 Iván Álvarez: https://github.com/Ivalpe2
+
+
 
 * Art
 * UI
