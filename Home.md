@@ -10,9 +10,9 @@ In "Vampire Killer," players take on the role of Simon Belmont, who is on a ques
 
 ### Students
 
-Bernat Loza: (FALTA)
+Bernat Loza: https://github.com/Bernifoxjedi
 
-Iván Álvarez: (FALTA)
+Iván Álvarez: https://github.com/Ivalpe2
 
 ### Index
 
