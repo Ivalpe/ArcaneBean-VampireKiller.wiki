@@ -36,14 +36,6 @@ In "Metroid," players assume the role of Samus Aran, a bounty hunter equipped wi
 
 One of the hallmark features of the "Metroid" series is its non-linear progression. Players often encounter obstacles or areas that cannot be accessed without specific upgrades or abilities. As players collect new power-ups, such as missiles, energy tanks, and movement-enhancing abilities like the Morph Ball and Space Jump, they gain access to previously inaccessible areas, encouraging exploration and backtracking.
 
-## Market Positioning (ESTO NO LO ENCUENTRO)
-
-### Achievements
-
-### Sales
-
-### Awards
-
 ## Technical Profile
 
 ### Hardware
