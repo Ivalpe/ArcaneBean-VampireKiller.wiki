@@ -55,6 +55,12 @@ This first level is the start of the game, so, in proportion it has way less ite
 
 ### Enemies
 
+| Enemy         | Name          |
+| ------------- | ------------- |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Sprites/Enemies/Bat.png)  | Content Cell  |
+
 ### Bosses
 
 ## Gameplay
