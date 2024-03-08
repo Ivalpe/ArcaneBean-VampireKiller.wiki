@@ -16,7 +16,7 @@ Determining the difficulty level of each level is a difficult task due to each p
 
 ## Stage 0:
 
-### Items:  (https://www.castlevaniacrypt.com/vk/) AQUI ESTÁ TODO
+### Items:  
 
 This first level is the start of the game, so, in proportion it has way less items. Here we have a list of items that we find in this first level:
 
