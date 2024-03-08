@@ -22,9 +22,9 @@ This first level is the start of the game, so, in proportion it has way less ite
 
 | Items         | Name          | found         | Description   |
 | ------------- | ------------- | ------------- | ------------- |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BigHearth.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MorningStar.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/SmallHearth.png)  | Content Cell  | Content Cell  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BigHearth.png)  |  Big Hearth | Candles, Enemies, wall  | Sub-Weapon Power-up, Currency  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MorningStar.png)  | Morning star  | Candles, Chest, Merchant  | Main weapon  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/SmallHearth.png)  | Small Hearth  | Candles, Enemies  | Sub-Weapon Power-up, Currency  |
 
 ### Enemies
 
