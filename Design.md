@@ -1,5 +1,12 @@
 ## Narrative Structure  
 
+Transylvania enjoyed a century of peace thanks to the legendary hero Christopher Belmont, a vampire hunter who a hundred years ago wielded a sacred whip called the Vampire Killer. The whip defeated Count Dracula. The people of a small town in Transylvania celebrate Easter to celebrate the resurrection of Christ and enjoy his riches, but every hundred years the power of Christ weakens and the hearts of the people darken as they long for chaos and destruction. 
+
+During this time, a group of evil people attempted to revive Count Dracula so he could wreak havoc and destruction across the world. As the Easter celebrations continue with a grand carnival, the villains gather at a monastery on the outskirts of the town to celebrate a black mass to bring Count Dracula back to life. The men managed to recover their master. Lightning strikes the monastery where a ceremony celebrating the resurrection of Count Dracula is taking place. When the Count returns, the demonic castle tored down a hundred years ago reappears in Transylvania and his legions of loyal men reorganize.
+
+Simon Belmont, descendant of Christopher Belmont, knows that as a member of the Belmont clan and current wielder of the Vampire Killer whip, it is his duty to bring peace to Transylvania by destroying Dracula. Peace and stability. The Count's powers are said to increase with each resurrection, but Simon does not care. He will take the whip that Christopher used to kill Dracula a hundred years ago and enter the castle alone. Will Simon prove himself to be a powerful vampire hunter, defying the monsters and traps of Dracula's castle and ultimately destroying Count Dracula himself?
+
+
 ## Levels
 
 ### Diffculty
