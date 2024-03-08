@@ -38,17 +38,17 @@ This first level is the start of the game, so, in proportion it has way less ite
 
 | Items         | Name          | found         | Description   |
 | ------------- | ------------- | ------------- | ------------- |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BigHearth.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BlueCrystal.png)| Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Key.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MasterKey.png)  | Content Cell  | Content Cell  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BigHearth.png)  | Big Hearth | Candles, Enemies, wall  | Sub-Weapon Power-up, Currency  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BlueCrystal.png)| Blue Cristal  | Content Cell  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Key.png)  | Key  | Candles, Chest  | Opens 1 Treasure Chest  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MasterKey.png)  | White Key  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MoneyBag.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MorningStar.png)  | Content Cell  | Content Cell  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MorningStar.png)  | Morning star  | Candles, Chest, Merchant  | Main weapon  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Potion.png)  | Content Cell  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/PurpleShield.png)  | Content Cell  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/RedCrystal.png)  | Content Cell  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Ring.png)  | Content Cell  | Content Cell  | Content Cell  |
-| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/SmallHearth.png)  | Content Cell  | Content Cell  | Content Cell  |
+| ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/SmallHearth.png)  | Small Hearth  | Candles, Enemies  | Sub-Weapon Power-up, Currency  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/WhiteBook.png)  | Content Cell  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/WhiteCross.png)  | Content Cell  | Content Cell  | Content Cell  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/WhiteKey.png)  | Content Cell  | Content Cell  | Content Cell  |
