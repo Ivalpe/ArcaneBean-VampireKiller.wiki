@@ -17,10 +17,6 @@
 
 ## All Audio Files
 
-### Link to the music in wav format
-
-https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Wav
-
 ### Link to the music in ogg format
 
-https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Music/Ogg
+https://github.com/Ivalpe2/ArcaneBean-VampireKiller/tree/main/Wiki/Audio/Music
