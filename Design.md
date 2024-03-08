@@ -16,6 +16,8 @@ Determining the difficulty level of each level is a difficult task due to each p
 
 ## Stage 0:
 
+There are no enemies or bosses in this area.
+
 ### Items:  
 
 This first level is the start of the game, so, in proportion it has way less items. Here we have a list of items that we find in this first level:
@@ -28,7 +30,11 @@ This first level is the start of the game, so, in proportion it has way less ite
 
 ### Enemies
 
+Nome.
+
 ### Bosses
+
+None.
 
 ## Stage 2:
 
@@ -94,5 +100,7 @@ Jump: Use the jump key to make Simon jump over obstacles, traps and enemies. It 
 Attack: Use the attack button to have Simon use his whip against enemies. You can also switch between sub-weapons you have collected to use them strategically during combat.
 
 Select Sub-Weapons: If you have collected sub-weapons such as axes, holy water or crosses, you can select them using a designated button to switch between the various sub-weapons.
+
+Also you can use F1 to pause and f2 to open the map.
 
 These controls vary depending on the platform Vampire Killer is played on, but for the original MSX version, these would be the basic controls for managing Simon Belmont through the game.
