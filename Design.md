@@ -41,13 +41,10 @@ This first level is the start of the game, so, in proportion it has way less ite
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BigHearth.png)  | Big Hearth | Candles, Enemies, wall  | Sub-Weapon Power-up, Currency  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/BlueCrystal.png)| Blue Cristal  | Candles, Chest  | Temporary Invincibility  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Key.png)  | Key  | Candles, Chest  | Opens 1 Treasure Chest  |
-
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MasterKey.png)  | Master Key  | Various Locations  | Opens many Treasure Chests  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MoneyBag.png)  | Money Bag  | Candles, Enemies, Wall  | Increases points  |
-
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/MorningStar.png)  | Morning star  | Candles, Chest, Merchant  | Main weapon  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Potion.png)  | Potion  | Candles, Chest  | Fully Restores Energy  |
-
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/PurpleShield.png)  | Purple Shield  | Enemy, Merchant  | Increases Defense  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/RedCrystal.png)  | Red Crystal  | Candles, Chest  | Clears Stage and Fully Replenishes Energy  |
 | ![Item](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Items/Ring.png)  | Ring  | Candles, Chest  | Temporary Invincibility  |
