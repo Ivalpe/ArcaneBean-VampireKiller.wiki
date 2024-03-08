@@ -7,9 +7,12 @@ During this time, a group of evil people attempted to revive Count Dracula so he
 Simon Belmont, descendant of Christopher Belmont, knows that as a member of the Belmont clan and current wielder of the Vampire Killer whip, it is his duty to bring peace to Transylvania by destroying Dracula. Peace and stability. The Count's powers are said to increase with each resurrection, but Simon does not care. He will take the whip that Christopher used to kill Dracula a hundred years ago and enter the castle alone. Will Simon prove himself to be a powerful vampire hunter, defying the monsters and traps of Dracula's castle and ultimately destroying Count Dracula himself?
 
 
-## Levels
+## Levels:
+He've decided todo level 0, the intro and level 2
 
-### Diffculty
+### Diffculty:
+
+Determining the difficulty level of each level is a difficult task due to each person's skill level. But we found that as logical as it seems, players struggle to complete the level as the stage progresses. This happens because each level is designed to be more difficult than the next.
 
 ### Items  (https://www.castlevaniacrypt.com/vk/) AQUI ESTÁ TODO
 
