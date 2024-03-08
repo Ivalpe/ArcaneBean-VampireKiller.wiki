@@ -50,10 +50,6 @@ One of the hallmark features of the "Metroid" series is its non-linear progressi
 
 Was released for MSX2 in 1986 and for Windows and Wii U in 2014.
 
-### Original Resolution (NO ENCONTRADO)
-
-### FPS
-
 ## History of the game
 
 "Vampire Killer," developed and published by Konami, emerged onto the gaming scene on October 30, 1986, for the MSX platform. Akihiko Nagata served as the game's designer, while Kinuyo Yamashita composed its memorable soundtrack. This action-platformer, with its single-player mode, showcased innovative gameplay and atmospheric design. Released initially in Japan, "Vampire Killer" made its way to European shores in 1987. The game, presented in cartridge format, remains a significant milestone in gaming history, setting the stage for the iconic Castlevania series.
