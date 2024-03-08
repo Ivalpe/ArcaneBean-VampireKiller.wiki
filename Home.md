@@ -15,18 +15,15 @@ Bernat Loza: https://github.com/Bernifoxjedi
 
 Bernat Loza: https://github.com/Bernifoxjedi        Iván Álvarez: https://github.com/Ivalpe2
 
-* Design                                           * Art
+* Design   --------------------------------------- * Art
 * General analysis                                 * UI
 * Welcome Page                                     * Audio
 
 
 Iván Álvarez: https://github.com/Ivalpe2
 
-![Ivan](https://github.com/Ivalpe2/ArcaneBean-VampireKiller/blob/main/Wiki/Photos/Ivan.jpg)
 
-* Art
-* UI
-* Audio
+
 
 ### Index
 
